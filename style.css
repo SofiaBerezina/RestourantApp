@@ -45,6 +45,7 @@ body {
     font-size: var(--font-size-text);
     color: var(--color-menu-text);
     font-weight: var(--font-weight-semibold);
+    min-width: var(--container-width);
 }
 
 section {
