@@ -1,19 +1,26 @@
 :root {
     --font-family-base: 'Inter', sans-serif;
 
+    --color-white: #fff;
     --color-menu-text: #555555;
     --color-dark: #1C1C1C;
+    --color-yellow: #FEDD2C;
     --color-button-x: #393939;
     --color-label-green: #1DAA0F;
     --color-light-gray: #727272;
     --color-light: #F4F4F4;
     --color-blue: #0094E4;
     --color-orange: #FC7D04;
-    --color-menu-bg: linear-gradient(to right, #FEDD2C, #F9C201);
+    --color-label-bg: rgba(0, 0, 0, 0.6);
+    --color-card-gradient: linear-gradient(to bottom, transparent 50%, rgba(0, 0, 0, 0.5) 100%);
+    --color-menu-bg: linear-gradient(to right, var(--color-yellow), #F9C201);
 
+    --font-size-labels: 14px;
     --font-size-text: 16px;
     --font-size-text-medium: 18px;
     --font-size-text-large: 24px;
+    --font-size-h2: 32px;
+    --font-size-h1: 40px;
 
     --container-width: 1440px;
     --container-padding-x: 15px;
@@ -21,6 +28,7 @@
     --line-height-small: 16px;
     --line-height-medium: 24px;
     --line-height-large: 32px;
+    --line-height-large-xl: 40px;
 
     --font-weight-semibold: 600;
     --font-weight-regular: 400;
@@ -149,7 +157,7 @@ section {
 }
 
 .section-header {
-    font-size: 40px;
+    font-size: var(--font-size-h1);
     color: var(--color-dark);
     font-weight: var(--font-weight-semibold);
     margin-top: 32px;
@@ -192,7 +200,7 @@ section {
 .bg-gradient {
     position: absolute;
     top: 0;
-    background: linear-gradient(to bottom, transparent 50%, rgba(0, 0, 0, 0.5) 100%);
+    background: var(--color-card-gradient);
     height: 100%;
     width: 100%;
     border-radius: 16px;
@@ -297,4 +305,101 @@ button.close-banner {
 .hot {
     background-color: var(--color-orange);
     right: 52px;
+}
+
+.cards-container {
+    margin-top: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+.card-item {
+    display: flex;
+    background-repeat: no-repeat;
+    background-size: 100% auto;
+    width: 640px;
+    height: 360px;
+    border-radius: 16px;
+    background-position: 0 -30px;
+}
+
+.card-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: var(--color-menu-bg);
+    background: var(--color-card-gradient);
+    padding: 32px;
+    border-radius: 16px;
+    width: 100%;
+}
+
+.card-header {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    font-size: var(--font-size-h2);
+    font-weight: var(--font-weight-semibold);
+    line-height: var(--line-height-large-xl);
+    color: var(--color-white);
+}
+
+.label {
+    display: block;
+    padding: 8px;
+    border-radius: 8px;
+    width: fit-content;
+    font-weight: var(--font-weight-semibold);
+    font-size: var(--font-size-labels);
+}
+
+.label.grey {
+    background-color: var(--color-label-bg);
+    color: var(--color-white);
+}
+
+.restaurants .label.grey.second {
+    position: absolute;
+    left: 183px;
+}
+
+.label.grey.second {
+    position: absolute;
+    left: 94px;
+}
+
+.labels {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+
+.label.soon {
+    color: var(--color-dark);
+    background-color: var(--color-yellow);
+}
+
+.label.end {
+    color: var(--color-white);
+    background-color: var(--color-light-gray);
+}
+
+.all-events {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 32px;
+    width: 100%;
+    padding: 16px 24px;
+    border-radius: 16px;
+    color: var(--color-dark);
+    border: solid 2px var(--color-dark);
+    background-color: transparent;
+    font-family: var(--font-family-base);
+    font-size: var(--font-size-text-medium);
+    line-height: var(--line-height-medium);
+    font-weight: var(--font-weight-semibold);
 }
