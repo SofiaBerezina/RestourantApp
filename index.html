@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="ru">
 <head>
+    <title>Resto App</title>
     <meta charset="UTF-8">
     <meta name="viewport"
           content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
@@ -8,16 +9,20 @@
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+          rel="stylesheet">
 </head>
 <body>
 
 <div class="banner">
     <span class="banner-text">Бесплатная доставка от 1 000 ₽</span>
     <button class="close-banner">
-        <svg class="button-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z" fill="#393939"/>
-            <path d="M14.2982 15.3587C14.5911 15.6516 15.0659 15.6516 15.3588 15.3587C15.6517 15.0658 15.6517 14.5909 15.3588 14.298L13.0608 12L15.3588 9.70197C15.6517 9.40908 15.6517 8.9342 15.3588 8.64131C15.0659 8.34842 14.591 8.34842 14.2982 8.64131L12.0001 10.9393L9.70198 8.64118C9.40908 8.34829 8.93421 8.34829 8.64132 8.64118C8.34842 8.93407 8.34842 9.40895 8.64132 9.70184L10.9395 12L8.6413 14.2982C8.34841 14.5911 8.34841 15.0659 8.6413 15.3588C8.93419 15.6517 9.40907 15.6517 9.70196 15.3588L12.0001 13.0607L14.2982 15.3587Z" fill="white"/>
+        <svg class="button-icon" width="24" height="24" viewBox="0 0 24 24" fill="none"
+             xmlns="http://www.w3.org/2000/svg">
+            <path d="M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z"
+                  fill="#393939"/>
+            <path d="M14.2982 15.3587C14.5911 15.6516 15.0659 15.6516 15.3588 15.3587C15.6517 15.0658 15.6517 14.5909 15.3588 14.298L13.0608 12L15.3588 9.70197C15.6517 9.40908 15.6517 8.9342 15.3588 8.64131C15.0659 8.34842 14.591 8.34842 14.2982 8.64131L12.0001 10.9393L9.70198 8.64118C9.40908 8.34829 8.93421 8.34829 8.64132 8.64118C8.34842 8.93407 8.34842 9.40895 8.64132 9.70184L10.9395 12L8.6413 14.2982C8.34841 14.5911 8.34841 15.0659 8.6413 15.3588C8.93419 15.6517 9.40907 15.6517 9.70196 15.3588L12.0001 13.0607L14.2982 15.3587Z"
+                  fill="white"/>
         </svg>
     </button>
 </div>
@@ -26,25 +31,26 @@
     <div class="container header__container">
 
         <a href="#" class="header-logo">
-            <img src="images/icons/logo.svg" alt="restoapp logo" class="header-logo-image" width="137" height="22" loading="lazy">
+            <img src="images/icons/logo.svg" alt="restoapp logo" class="header-logo__image" width="137" height="22"
+                 loading="lazy">
         </a>
 
         <nav class="header-menu">
-            <ul class="header-menu-list">
-                <li class="header-menu-item">
-                    <a href="#" class="header-menu-link">Меню</a>
+            <ul class="header-menu__list">
+                <li class="header-menu__item">
+                    <a href="#" class="header-menu__link">Меню</a>
                 </li>
-                <li class="header-menu-item">
-                    <a href="#" class="header-menu-link">Акции</a>
+                <li class="header-menu__item">
+                    <a href="#" class="header-menu__link">Акции</a>
                 </li>
-                <li class="header-menu-item">
-                    <a href="#" class="header-menu-link">О нас</a>
+                <li class="header-menu__item">
+                    <a href="#" class="header-menu__link">О нас</a>
                 </li>
-                <li class="header-menu-item">
-                    <a href="#" class="header-menu-link">События</a>
+                <li class="header-menu__item">
+                    <a href="#" class="header-menu__link">События</a>
                 </li>
-                <li class="header-menu-item">
-                    <a href="#" class="header-menu-link">Зоны доставки</a>
+                <li class="header-menu__item">
+                    <a href="#" class="header-menu__link">Зоны доставки</a>
                 </li>
             </ul>
         </nav>
@@ -54,18 +60,12 @@
                 <p class="schedule">Прием заказов с 10:00 до 22:40</p>
             </div>
             <div class="buttons">
-                <button class="account__button">
-                    <svg width="24" height="24" viewBox="0 0 24 24">
-                        <path d="M12 3.85002C10.2603 3.85002 8.85 5.26033 8.85 7.00002C8.85 8.73972 10.2603 10.15 12 10.15C13.7397 10.15 15.15 8.73972 15.15 7.00002C15.15 5.26033 13.7397 3.85002 12 3.85002ZM7.15 7.00002C7.15 4.32144 9.32142 2.15002 12 2.15002C14.6786 2.15002 16.85 4.32144 16.85 7.00002C16.85 9.67861 14.6786 11.85 12 11.85C9.32142 11.85 7.15 9.67861 7.15 7.00002ZM7.43038 15.7854C6.25399 16.3736 5.85 17.0289 5.85 17.5C5.85 17.9711 6.25399 18.6264 7.43038 19.2146C8.55593 19.7774 10.1703 20.15 12 20.15C13.8297 20.15 15.4441 19.7774 16.5696 19.2146C17.746 18.6264 18.15 17.9711 18.15 17.5C18.15 17.0289 17.746 16.3736 16.5696 15.7854C15.4441 15.2226 13.8297 14.85 12 14.85C10.1703 14.85 8.55593 15.2226 7.43038 15.7854ZM6.67012 14.2649C8.07807 13.5609 9.96366 13.15 12 13.15C14.0363 13.15 15.9219 13.5609 17.3299 14.2649C18.687 14.9434 19.85 16.0381 19.85 17.5C19.85 18.9619 18.687 20.0566 17.3299 20.7352C15.9219 21.4391 14.0363 21.85 12 21.85C9.96366 21.85 8.07807 21.4391 6.67012 20.7352C5.31301 20.0566 4.15 18.9619 4.15 17.5C4.15 16.0381 5.31301 14.9434 6.67012 14.2649Z"/>
-                    </svg>
-                </button>
-                <button class="cart__button">
-                    <svg width="24" height="24" viewBox="0 0 24 24">
-                        <path d="M20.0343 6.05767C19.8234 5.80451 19.5593 5.6009 19.2607 5.4613C18.9622 5.3217 18.6367 5.24954 18.3071 5.24994H6.18142L6.14992 4.9867C6.08546 4.43953 5.82247 3.93503 5.41081 3.56884C4.99915 3.20266 4.46743 3.00026 3.91648 3L3.74998 3C3.55107 3 3.36031 3.07902 3.21966 3.21966C3.07902 3.36031 3 3.55107 3 3.74998C3 3.94889 3.07902 4.13965 3.21966 4.2803C3.36031 4.42095 3.55107 4.49996 3.74998 4.49996H3.91648C4.10017 4.49999 4.27747 4.56743 4.41474 4.68949C4.55202 4.81156 4.63972 4.97976 4.66121 5.1622L5.69318 13.937C5.80032 14.8495 6.23878 15.691 6.92533 16.3017C7.61189 16.9123 8.49875 17.2497 9.41759 17.2496H17.2496C17.4485 17.2496 17.6393 17.1706 17.78 17.03C17.9206 16.8893 17.9996 16.6986 17.9996 16.4997C17.9996 16.3008 17.9206 16.11 17.78 15.9693C17.6393 15.8287 17.4485 15.7497 17.2496 15.7497H9.41759C8.95339 15.7484 8.50096 15.6035 8.12232 15.335C7.74368 15.0664 7.45737 14.6874 7.30264 14.2497H16.2424C17.1216 14.2498 17.9729 13.9409 18.6475 13.3771C19.3221 12.8132 19.7771 12.0303 19.9331 11.165L20.5218 7.89963C20.5806 7.57564 20.5674 7.24269 20.4831 6.92438C20.3989 6.60607 20.2457 6.31017 20.0343 6.05767ZM19.0496 7.63338L18.4601 10.8988C18.3665 11.4185 18.093 11.8888 17.6875 12.2272C17.2821 12.5656 16.7705 12.7506 16.2424 12.7498H7.06415L6.35842 6.74991H18.3071C18.4173 6.74925 18.5263 6.77287 18.6263 6.8191C18.7263 6.86532 18.8149 6.93301 18.8857 7.01735C18.9566 7.1017 19.0081 7.20062 19.0364 7.30709C19.0647 7.41357 19.0692 7.52497 19.0496 7.63338Z"/>
-                        <path d="M8.24996 21C9.07836 21 9.74992 20.3284 9.74992 19.5C9.74992 18.6716 9.07836 18.0001 8.24996 18.0001C7.42155 18.0001 6.75 18.6716 6.75 19.5C6.75 20.3284 7.42155 21 8.24996 21Z"/>
-                        <path d="M15.7497 21C16.5781 21 17.2496 20.3284 17.2496 19.5C17.2496 18.6716 16.5781 18.0001 15.7497 18.0001C14.9213 18.0001 14.2497 18.6716 14.2497 19.5C14.2497 20.3284 14.9213 21 15.7497 21Z"/>
-                    </svg>
-                </button>
+                <a class="account__button">
+                    <img src="images/icons/user-02.svg" alt="user-icon" class="account__icon">
+                </a>
+                <a class="cart__button">
+                    <img src="images/icons/basket.svg" alt="cart-icon" class="cart__icon" width="24" height="24">
+                </a>
             </div>
         </div>
 
@@ -74,226 +74,249 @@
 
 <main class="content">
     <div class="container">
+
         <section class="menu">
-            <h1 class="section-header">Меню</h1>
-            <div class="section-list">
-                <a class="menu-list-item" href="#">
-                    <img src="images/pizza.jpg" alt="Пицца" class="menu-image">
-                    <div class="bg-gradient"></div>
-                    <h3>Пицца</h3>
-                </a>
-                <a class="menu-list-item" href="#">
-                    <img src="images/soups.png" alt="Супы" class="menu-image">
-                    <div class="bg-gradient"></div>
-                    <h3>Супы</h3>
-                </a>
-                <a class="menu-list-item" href="#">
-                    <img src="images/hot-dishes.jpg" alt="Горячие блюда" class="menu-image">
-                    <div class="bg-gradient"></div>
-                    <h3>Горячие блюда</h3>
-                </a>
-                <a class="menu-list-item" href="#">
-                    <img src="images/salads.jpg" alt="Салаты" class="menu-image">
-                    <div class="bg-gradient"></div>
-                    <h3>Салаты</h3>
-                </a>
-            </div>
+            <h2 class="section-header">Меню</h2>
+            <ul class="section-list">
+                <li>
+                    <a class="menu-list__item" href="#">
+                        <img src="images/pizza.jpg" alt="Пицца" class="menu-image">
+                        <div class="bg-gradient"></div>
+                        <h3>Пицца</h3>
+                    </a>
+                </li>
+                <li>
+                    <a class="menu-list__item" href="#">
+                        <img src="images/soups.png" alt="Супы" class="menu-image">
+                        <div class="bg-gradient"></div>
+                        <h3>Супы</h3>
+                    </a>
+                </li>
+                <li>
+                    <a class="menu-list__item" href="#">
+                        <img src="images/hot-dishes.jpg" alt="Горячие блюда" class="menu-image">
+                        <div class="bg-gradient"></div>
+                        <h3>Горячие блюда</h3>
+                    </a>
+                </li>
+                <li>
+                    <a class="menu-list__item" href="#">
+                        <img src="images/salads.jpg" alt="Салаты" class="menu-image">
+                        <div class="bg-gradient"></div>
+                        <h3>Салаты</h3>
+                    </a>
+                </li>
+            </ul>
         </section>
 
         <section class="new-products">
-            <h1 class="section-header">Новинки</h1>
-            <div class="section-list">
-
-                <div class="pop-list-item">
-                    <a href="#" class="pop-list-item-link">
-                        <img src="images/soup.jpg" alt="Суп" class="pop-list-image">
+            <h2 class="section-header">Новинки</h2>
+            <ul class="section-list">
+                <li class="pop-list__item">
+                    <a href="#" class="pop-list__link">
+                        <img src="images/soup.jpg" alt="Суп" class="pop-list__image">
                         <span class="food-label">
-                            <svg width="20" height="20" viewBox="0 0 20 20">
-                                <path d="M18 3C18 6.55 15.3562 9.48438 11.9312 9.9375C11.7094 8.26875 10.975 6.7625 9.89062 5.58437C11.0875 3.44687 13.375 2 16 2H17C17.5531 2 18 2.44687 18 3ZM2 5C2 4.44688 2.44687 4 3 4H4C7.86562 4 11 7.13438 11 11V12V17C11 17.5531 10.5531 18 10 18C9.44688 18 9 17.5531 9 17V12C5.13438 12 2 8.86562 2 5Z" fill="currentColor"/>
-                            </svg>
+                            <img src="images/icons/leaves.svg" alt="vegeterian-dish" class="veg-icon">
                         </span>
-                        <h3 class="pop-item-header">Китайский яичный суп</h3>
-                        <p class="pop-item-text">Традиционный китайский суп с яйцом и томатами черри</p>
+                        <h3 class="pop-item__header">Китайский яичный суп</h3>
+                        <p class="pop-item__text">Традиционный китайский суп с яйцом и томатами черри</p>
                     </a>
                     <button class="drop-to-cart">350 ₽</button>
-                </div>
-
-                <div class="pop-list-item">
-                    <a href="#" class="pop-list-item-link">
-                        <img src="images/paella.jpg" alt="Паэлья" class="pop-list-image">
+                </li>
+                <li class="pop-list__item">
+                    <a href="#" class="pop-list__link">
+                        <img src="images/paella.jpg" alt="Паэлья" class="pop-list__image">
                         <span class="food-label">
-                            <svg width="20" height="20" viewBox="0 0 20 20">
-                                <path d="M18 3C18 6.55 15.3562 9.48438 11.9312 9.9375C11.7094 8.26875 10.975 6.7625 9.89062 5.58437C11.0875 3.44687 13.375 2 16 2H17C17.5531 2 18 2.44687 18 3ZM2 5C2 4.44688 2.44687 4 3 4H4C7.86562 4 11 7.13438 11 11V12V17C11 17.5531 10.5531 18 10 18C9.44688 18 9 17.5531 9 17V12C5.13438 12 2 8.86562 2 5Z" fill="currentColor"/>
-                            </svg>
+                            <img src="images/icons/leaves.svg" alt="vegeterian-dish" class="veg-icon">
                         </span>
-                        <h3 class="pop-item-header">Паэлья</h3>
-                        <p class="pop-item-text">Традиционное испанское блюдо — рис, колбаски чоризо, куриное бедро, кальмар, кукуруза, горошек, специи</p>
+                        <h3 class="pop-item__header">Паэлья</h3>
+                        <p class="pop-item__text">Традиционное испанское блюдо — рис, колбаски чоризо, куриное
+                            бедро, кальмар, кукуруза, горошек, специи</p>
                     </a>
                     <button class="drop-to-cart">660 ₽</button>
-                </div>
-
-                <div class="pop-list-item">
-                    <a href="#" class="pop-list-item-link">
-                        <img src="images/beef.jpg" alt="Биф" class="pop-list-image">
-                        <h3 class="pop-item-header">Биф Бургеньон</h3>
-                        <p class="pop-item-text">Блюдо французской кухни — тушёные кусочки говядины с картофелем и болгарским перцем</p>
+                </li>
+                <li class="pop-list__item">
+                    <a href="#" class="pop-list__link">
+                        <img src="images/beef.jpg" alt="Биф" class="pop-list__image">
+                        <h3 class="pop-item__header">Биф Бургеньон</h3>
+                        <p class="pop-item__text">Блюдо французской кухни — тушёные кусочки говядины с картофелем
+                            и болгарским перцем</p>
                     </a>
                     <button class="drop-to-cart">630 ₽</button>
-                </div>
-
-                <div class="pop-list-item">
-                    <a href="#" class="pop-list-item-link">
-                        <img src="images/cucumbers.jpg" alt="Огурцы" class="pop-list-image">
+                </li>
+                <li class="pop-list__item">
+                    <a href="#" class="pop-list__link">
+                        <img src="images/cucumbers.jpg" alt="Огурцы" class="pop-list__image">
                         <span class="food-label">
-                            <svg width="20" height="20" viewBox="0 0 20 20">
-                                <path d="M18 3C18 6.55 15.3562 9.48438 11.9312 9.9375C11.7094 8.26875 10.975 6.7625 9.89062 5.58437C11.0875 3.44687 13.375 2 16 2H17C17.5531 2 18 2.44687 18 3ZM2 5C2 4.44688 2.44687 4 3 4H4C7.86562 4 11 7.13438 11 11V12V17C11 17.5531 10.5531 18 10 18C9.44688 18 9 17.5531 9 17V12C5.13438 12 2 8.86562 2 5Z" fill="currentColor"/>
-                            </svg>
+                            <img src="images/icons/leaves.svg" alt="vegeterian-dish" class="veg-icon">
                         </span>
-                        <h3 class="pop-item-header">Битые огурцы</h3>
-                        <p class="pop-item-text">Салат из свежих битых огурцов с уйгурским соусом, кешью и кунжутом</p>
+                        <h3 class="pop-item__header">Битые огурцы</h3>
+                        <p class="pop-item__text">Салат из свежих битых огурцов с уйгурским соусом, кешью
+                            и кунжутом</p>
                     </a>
                     <button class="drop-to-cart">320 ₽</button>
-                </div>
-
-            </div>
+                </li>
+            </ul>
         </section>
 
         <section class="popular-products">
-            <h1 class="section-header">Популярное</h1>
-            <div class="section-list">
+            <h2 class="section-header">Популярное</h2>
+            <ul class="section-list">
 
-                <div class="pop-list-item">
+                <li class="pop-list__item">
                     <a href="#" class="pop-list-item-link">
-                        <img src="images/pepperoni.jpg" alt="Пепперони" class="pop-list-image">
-                        <h3 class="pop-item-header">Пепперони</h3>
-                        <p class="pop-item-text">Просто и вкусно - томатная основа маринара, колбаски пепперони и сыр моцарелла</p>
+                        <img src="images/pepperoni.jpg" alt="Пепперони" class="pop-list__image">
+                        <h3 class="pop-item__header">Пепперони</h3>
+                        <p class="pop-item__text">Просто и вкусно - томатная основа маринара, колбаски пепперони и сыр
+                            моцарелла</p>
                     </a>
                     <button class="drop-to-cart">660 ₽</button>
-                </div>
-
-                <div class="pop-list-item">
-                    <a href="#" class="pop-list-item-link">
-                        <img src="images/gorgonzolla.jpg" alt="Груша Горгонзола" class="pop-list-image">
+                </li>
+                <li class="pop-list__item">
+                    <a href="#" class="pop-list__link">
+                        <img src="images/gorgonzolla.jpg" alt="Груша Горгонзола" class="pop-list__image">
                         <span class="food-label">
-                            <svg width="20" height="20" viewBox="0 0 20 20">
-                                <path d="M18 3C18 6.55 15.3562 9.48438 11.9312 9.9375C11.7094 8.26875 10.975 6.7625 9.89062 5.58437C11.0875 3.44687 13.375 2 16 2H17C17.5531 2 18 2.44687 18 3ZM2 5C2 4.44688 2.44687 4 3 4H4C7.86562 4 11 7.13438 11 11V12V17C11 17.5531 10.5531 18 10 18C9.44688 18 9 17.5531 9 17V12C5.13438 12 2 8.86562 2 5Z" fill="currentColor"/>
-                            </svg>
+                            <img src="images/icons/leaves.svg" alt="vegeterian-dish" class="veg-icon">
                         </span>
-                        <h3 class="pop-item-header">Груша Горгонзола</h3>
-                        <p class="pop-item-text">Нежная пицца на основе сливочного соуса с сыром горгондзола, грушей, медом и кедровыми орехами</p>
+                        <h3 class="pop-item__header">Груша Горгонзола</h3>
+                        <p class="pop-item__text">Нежная пицца на основе сливочного соуса с сыром горгондзола, грушей,
+                            медом и кедровыми орехами</p>
                     </a>
                     <button class="drop-to-cart">780 ₽</button>
-                </div>
-
-                <div class="pop-list-item">
-                    <a href="#" class="pop-list-item-link">
-                        <img src="images/soups.png" alt="Фо Бо" class="pop-list-image">
-                        <h3 class="pop-item-header">Фо Бо</h3>
-                        <p class="pop-item-text">Вьетнамский суп с рисовой лапшой, в котором используется говядина, свежая зелень и ростки сои. Подают с добавками, такими как мята, долька лайма, острый соус шрирача, азиатский уксус и лаоганма</p>
+                </li>
+                <li class="pop-list__item">
+                    <a href="#" class="pop-list__link">
+                        <img src="images/soups.png" alt="Фо Бо" class="pop-list__image">
+                        <h3 class="pop-item__header">Фо Бо</h3>
+                        <p class="pop-item__text">Вьетнамский суп с рисовой лапшой, в котором используется говядина,
+                            свежая зелень и ростки сои. Подают с добавками, такими как мята, долька лайма, острый соус
+                            шрирача, азиатский уксус и лаоганма</p>
                     </a>
                     <button class="drop-to-cart">490 ₽</button>
-                </div>
-
-                <div class="pop-list-item">
-                    <a href="#" class="pop-list-item-link">
-                        <img src="images/tomyum.jpg" alt="Том Ям" class="pop-list-image">
+                </li>
+                <li class="pop-list__item">
+                    <a href="#" class="pop-list__link">
+                        <img src="images/tomyum.jpg" alt="Том Ям" class="pop-list__image">
                         <span class="food-label hot">
-                            <svg width="20" height="20" viewBox="0 0 20 20">
-                                <path d="M12.3337 10.2222V7.41831L10.6852 6.6614C8.8576 8.83587 8.17445 14.4999 3.74989 14.4999C3.28574 14.4999 2.8406 14.6842 2.5124 15.0124C2.1842 15.3406 1.99982 15.7858 1.99982 16.2499C1.99982 16.7141 2.1842 17.1592 2.5124 17.4874C2.8406 17.8156 3.28574 18 3.74989 18C10.3952 18 15.3332 14.1602 16.8498 11.4266L15.6919 10.2222H12.3337ZM16.4304 6.21045C17.4355 4.34037 16.9123 2.82687 16.3323 2.09309C16.3102 2.06565 16.2825 2.04319 16.2511 2.0272C16.2197 2.01121 16.1852 2.00205 16.15 2.00031C16.1148 1.99856 16.0796 2.00429 16.0468 2.0171C16.0139 2.02991 15.9842 2.04953 15.9595 2.07465L15.2438 2.79343C15.2027 2.83518 15.1775 2.88993 15.1724 2.94828C15.1673 3.00663 15.1827 3.06492 15.216 3.11313C15.4304 3.4369 15.7488 4.21005 15.1722 5.37323C14.6089 5.12696 14.0007 4.99971 13.3859 4.99946C12.5109 4.99946 11.6983 5.26635 11.0002 5.70543L13.3337 6.77703V9.22214H16.1179L17.8267 10.9997C17.9286 10.6053 18.0005 10.1987 18.0005 9.77122C18.0011 9.1011 17.8618 8.43823 17.5914 7.82506C17.321 7.2119 16.9256 6.66196 16.4304 6.21045Z" fill="currentColor"/>
-                            </svg>
+                            <img src="images/icons/sharp.svg" alt="spicy-dish" class="spicy-icon">
 
                         </span>
                         <span class="food-label fish">
-                            <svg width="20" height="20" viewBox="0 0 20 20">
-                                <path d="M9.32832 5.5117C7.48686 5.65013 5.70998 6.25044 4.16187 7.25716C4.3643 6.4505 4.79304 5.71848 5.3976 5.14733C6.00215 4.57618 6.75733 4.18969 7.57419 4.03338C7.79034 3.9899 8.01352 3.99574 8.22711 4.05048C8.44069 4.10521 8.63917 4.20743 8.80776 4.34952C8.97636 4.4916 9.11072 4.6699 9.20085 4.87112C9.29098 5.07234 9.33455 5.2913 9.32832 5.5117ZM17.7585 5.49637C17.5165 5.1653 17.2096 4.88703 16.8565 4.67856C16.5033 4.47009 16.1114 4.33579 15.7046 4.28387C15.6527 3.87709 15.5184 3.48516 15.3099 3.13202C15.1014 2.77888 14.8232 2.47194 14.4921 2.22995C14.3223 2.10218 14.1203 2.0242 13.9087 2.00475C13.6971 1.98529 13.4842 2.02513 13.294 2.11981C13.1037 2.21448 12.9436 2.36025 12.8315 2.54078C12.7194 2.72132 12.6598 2.92949 12.6594 3.14199V6.66291C7.65147 6.66291 4.7941 7.62025 3.30779 10.1232C4.885 10.5352 6.32378 11.3604 7.47576 12.5138C8.62773 13.6672 9.45122 15.107 9.86129 16.6847C12.3669 15.199 13.3256 12.341 13.3256 7.32912L16.8465 7.32912C17.059 7.32865 17.2672 7.26904 17.4477 7.15695C17.6282 7.04487 17.774 6.88474 17.8687 6.69449C17.9633 6.50425 18.0032 6.2914 17.9837 6.07979C17.9643 5.86818 17.8863 5.66617 17.7585 5.49637ZM14.7912 10.6602H14.4748C14.3743 11.5628 14.193 12.4547 13.9332 13.325H14.4755C16.1323 13.3763 16.6646 10.7428 14.7912 10.6602ZM8.62947 17.263C7.03057 17.7213 4.27446 18.6906 2.78015 17.2083C2.5118 16.9408 2.30386 16.6189 2.17033 16.2642C2.0368 15.9096 1.98077 15.5305 2.00602 15.1524C2.06781 13.8592 2.31022 12.581 2.72619 11.355C4.16844 11.6801 5.48879 12.4079 6.53379 13.4537C7.57879 14.4995 8.3055 15.8205 8.62947 17.263ZM5.33107 15.3236C5.33107 15.1469 5.26088 14.9775 5.13594 14.8525C5.011 14.7276 4.84155 14.6574 4.66486 14.6574C4.48817 14.6574 4.31871 14.7276 4.19378 14.8525C4.06884 14.9775 3.99865 15.1469 3.99865 15.3236C3.99865 15.5003 4.06884 15.6698 4.19378 15.7947C4.31871 15.9196 4.48817 15.9898 4.66486 15.9898C4.84155 15.9898 5.011 15.9196 5.13594 15.7947C5.26088 15.6698 5.33107 15.5003 5.33107 15.3236Z" fill="currentColor"/>
-                            </svg>
+                            <img src="images/icons/seafood.svg" alt="seafood-dish" class="fish-icon">
 
                         </span>
-                        <h3 class="pop-item-header">Том Ям</h3>
-                        <p class="pop-item-text">Традиционный тайский суп, на основе кокосового молока и сливок, с добавлением креветок, кальмаров, грибов шиитаке и шампиньонов, помидоров черри и свежей зелени. Подается с паровым тайским рисом</p>
+                        <h3 class="pop-item__header">Том Ям</h3>
+                        <p class="pop-item__text">Традиционный тайский суп, на основе кокосового молока и сливок, с
+                            добавлением креветок, кальмаров, грибов шиитаке и шампиньонов, помидоров черри и свежей
+                            зелени. Подается с паровым тайским рисом</p>
                     </a>
                     <button class="drop-to-cart">590 ₽</button>
-                </div>
+                </li>
 
-            </div>
+            </ul>
         </section>
 
         <section class="stock">
-            <h1 class="section-header">Акции</h1>
-            <div class="cards-container">
-                <a href="#" class="card-item" style="background-image: url(images/bg-stock.jpg);">
-                    <div class="card-content">
-                        <span class="label grey">Скидка 10%</span>
-                        <h2 class="card-header">
-                            <span>Статус «Platina»</span>
-                            <span>привилегированным клиентам</span>
-                        </h2>
-                    </div>
-                </a>
-                <a href="#" class="card-item" style="background-image: url(images/bg-sale.jpg)">
-                    <div class="card-content">
-                        <span class="label grey">Скидка 5%</span>
-                        <h2 class="card-header">
-                            <span>Скидка на все покупки </span>
-                            <span>при регистрации</span>
-                        </h2>
-                    </div>
-                </a>
-            </div>
+            <h2 class="section-header">Акции</h2>
+            <ul class="cards-container">
+
+                <li>
+                    <a href="#" class="card-item" style="background-image: url(images/bg-stock.jpg);">
+                        <div class="card-content">
+                            <span class="label grey">Скидка 10%</span>
+                            <h3 class="card-header">
+                                <span>Статус «Platina»</span>
+                                <span>привилегированным клиентам</span>
+                            </h3>
+                        </div>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" class="card-item" style="background-image: url(images/bg-sale.jpg)">
+                        <div class="card-content">
+                            <span class="label grey">Скидка 5%</span>
+                            <h3 class="card-header">
+                                <span>Скидка на все покупки </span>
+                                <span>при регистрации</span>
+                            </h3>
+                        </div>
+                    </a>
+                </li>
+
+            </ul>
         </section>
 
         <section class="events">
-            <h1 class="section-header">События</h1>
-            <div class="cards-container">
-                <a href="#" class="card-item" style="background-image: url(images/bg-standup.jpg);">
-                    <div class="card-content">
-                        <div class="labels">
-                            <span class="label grey first">27 января</span>
-                            <span class="label grey second">В 21:00</span>
-                            <span class="label soon">Скоро</span>
+            <h2 class="section-header">События</h2>
+            <ul class="cards-container">
+                <li>
+                    <a href="#" class="card-item" style="background-image: url(images/bg-standup.jpg);">
+                        <div class="card-content">
+                            <div class="labels">
+                                <div class="left-labels">
+                                    <span class="label grey">27 января</span>
+                                    <span class="label grey">В 21:00</span>
+                                </div>
+                                <span class="label soon">Скоро</span>
+                            </div>
+                            <h2 class="card-header">Первый в этом году Stand-Up</h2>
                         </div>
-                        <h2 class="card-header">Первый в этом году Stand-Up</h2>
-                    </div>
-                </a>
-                <a href="#" class="card-item" style="background-image: url(images/bg-bd.jpg)">
-                    <div class="card-content">
-                        <div class="labels">
-                            <span class="label grey first">21 января</span>
-                            <span class="label grey second">Скидка 20%</span>
-                            <span class="label end">Завершено</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" class="card-item" style="background-image: url(images/bg-bd.jpg)">
+                        <div class="card-content">
+                            <div class="labels">
+                                <div class="left-labels">
+                                    <span class="label grey">21 января</span>
+                                    <span class="label grey">Скидка 20%</span>
+                                </div>
+                                <span class="label end">Завершено</span>
+                            </div>
+                            <h2 class="card-header">День рождения в «Гастроцех»</h2>
                         </div>
-                        <h2 class="card-header">День рождения в «Гастроцех»</h2>
-                    </div>
-                </a>
-            </div>
+                    </a>
+                </li>
+
+            </ul>
             <button class="all-events">Все события</button>
         </section>
 
         <section class="restaurants">
-            <h1 class="section-header">Наши заведения</h1>
-            <div class="cards-container">
-                <a href="#" class="card-item" style="background-image: url(images/bg-foodcourt.png); background-position: 0 0;">
-                    <div class="card-content">
-                        <div class="labels">
-                            <span class="label grey first">Открыт еще 1 ч 20 мин</span>
-                            <span class="label grey second">с 10:00 до 23:00</span>
-                            <span class="label soon">Открыт</span>
+            <h2 class="section-header">Наши заведения</h2>
+            <ul class="cards-container">
+                <li>
+                    <a href="#" class="card-item"
+                       style="background-image: url(images/bg-foodcourt.png); background-position: 0 0;">
+                        <div class="card-content">
+                            <div class="labels">
+                                <div class="left-labels">
+                                    <span class="label grey">Открыт еще 1 ч 20 мин</span>
+                                    <span class="label grey">с 10:00 до 23:00</span>
+                                </div>
+                                <span class="label soon">Открыт</span>
+                            </div>
+                            <h3 class="card-header">Фудкорт — Кафе «Гастроцех»</h3>
                         </div>
-                        <h2 class="card-header">Фудкорт — Кафе «Гастроцех»</h2>
-                    </div>
-                </a>
-                <a href="#" class="card-item" style="background-image: url(images/bg-wok.png); background-position: 0 0; ">
-                    <div class="card-content">
-                        <div class="labels">
-                            <span class="label grey first">Открыт еще 1 ч 20 мин</span>
-                            <span class="label grey second">с 10:00 до 23:00</span>
-                            <span class="label soon">Открыт</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" class="card-item" style="background-image: url(images/bg-wok.png); ">
+                        <div class="card-content">
+                            <div class="labels">
+                                <div class="left-labels">
+                                    <span class="label grey">Открыт еще 1 ч 20 мин</span>
+                                    <span class="label grey">с 10:00 до 23:00</span>
+                                </div>
+                                <span class="label soon">Открыт</span>
+                            </div>
+                            <h3 class="card-header">«Гастроцех» Пицца</h3>
                         </div>
-                        <h2 class="card-header">«Гастроцех» Пицца</h2>
-                    </div>
-                </a>
-            </div>
+                    </a>
+                </li>
+            </ul>
         </section>
+
     </div>
 </main>
 

@@ -19,8 +19,11 @@
     --font-size-text: 16px;
     --font-size-text-medium: 18px;
     --font-size-text-large: 24px;
-    --font-size-h2: 32px;
-    --font-size-h1: 40px;
+    --font-size-h3: 32px;
+    --font-size-h2: 40px;
+
+    --border-radius-small: 8px;
+    --border-radius-base: 16px;
 
     --container-width: 1440px;
     --container-padding-x: 15px;
@@ -49,7 +52,7 @@ ul {
 }
 
 body {
-    font-family: var(--font-family-base);
+    font-family: var(--font-family-base), sans-serif;
     font-size: var(--font-size-text);
     color: var(--color-menu-text);
     font-weight: var(--font-weight-semibold);
@@ -81,7 +84,7 @@ section {
     padding: 0 64px;
 }
 
-.header-menu-list {
+.header-menu__list {
     display: flex;
     align-items: center;
     flex-wrap: wrap;
@@ -89,7 +92,7 @@ section {
     line-height: var(--line-height-medium);
 }
 
-.header-menu-link  {
+.header-menu__link  {
     display: inline-flex;
     line-height: var(--line-height-medium);
     color: var(--color-menu-text);
@@ -111,17 +114,18 @@ section {
 
 }
 
-.buttons button {
+.buttons a {
     padding: 12px 16px;
     width: 56px;
     height: 48px;
     border: none;
-    border-radius: 16px;
+    border-radius: var(--border-radius-base);
 }
 
 .account__button {
     background-color: transparent;
     outline: 2px solid var(--color-dark);
+
 }
 
 
@@ -157,7 +161,7 @@ section {
 }
 
 .section-header {
-    font-size: var(--font-size-h1);
+    font-size: var(--font-size-h2);
     color: var(--color-dark);
     font-weight: var(--font-weight-semibold);
     margin-top: 32px;
@@ -170,23 +174,23 @@ section {
     margin-top: 32px;
 }
 
-.menu-list-item {
+.menu-list__item {
     position: relative;
     display: block;
     width: 100%;
     height: 304px;
-    border-radius: 16px;
+    border-radius: var(--border-radius-base);
     overflow: hidden;
     text-decoration: none;
 }
 
 .menu-image {
-    border-radius: 16px;
+    border-radius: var(--border-radius-base);
     width: 100%;
     height: 100%;
 }
 
-.menu-list-item h3 {
+.menu-list__item h3 {
     position: absolute;
     bottom: 16px;
     margin: 0;
@@ -203,7 +207,7 @@ section {
     background: var(--color-card-gradient);
     height: 100%;
     width: 100%;
-    border-radius: 16px;
+    border-radius: var(--border-radius-base);
 }
 
 .banner {
@@ -236,7 +240,7 @@ button.close-banner {
     font-size: var(--font-size-text-medium);
 }
 
-.pop-list-item {
+.pop-list__item {
     display: flex;
     flex-direction: column;
     gap: 16px;
@@ -245,10 +249,10 @@ button.close-banner {
     position: relative;
 }
 
-.pop-list-image {
+.pop-list__image {
     width: 304px;
     height: 304px;
-    border-radius: 16px
+    border-radius: var(--border-radius-base);
 }
 
 .food-label {
@@ -256,8 +260,7 @@ button.close-banner {
     background-color: var(--color-label-green);
     width: 36px;
     height: 36px;
-    color: white;
-    border-radius: 8px;
+    border-radius: var(--border-radius-small);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -266,7 +269,7 @@ button.close-banner {
     right: 8px;
 }
 
-.pop-item-header {
+.pop-item__header {
     font-size: var(--font-size-text-medium);
     font-weight: var(--font-weight-semibold);
     line-height: var(--line-height-medium);
@@ -274,7 +277,7 @@ button.close-banner {
     margin-top: 16px;
 }
 
-.pop-item-text {
+.pop-item__text {
     font-size: var(--font-size-text);
     font-weight: var(--font-weight-regular);
     line-height: var(--line-height-medium);
@@ -289,12 +292,12 @@ button.close-banner {
 
 .drop-to-cart {
     background-color: var(--color-light);
-    font-family: var(--font-family-base);
+    font-family: var(--font-family-base), sans-serif;
     font-size: var(--font-size-text-medium);
     font-weight: var(--font-weight-semibold);
     line-height: var(--line-height-medium);
     padding: 16px 24px;
-    border-radius: 16px;
+    border-radius: var(--border-radius-base);
     border: none;
 }
 
@@ -321,18 +324,17 @@ button.close-banner {
     background-size: 100% auto;
     width: 640px;
     height: 360px;
-    border-radius: 16px;
-    background-position: 0 -30px;
+    border-radius: var(--border-radius-base);
+    background-position: center;
 }
 
 .card-content {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    background-color: var(--color-menu-bg);
     background: var(--color-card-gradient);
     padding: 32px;
-    border-radius: 16px;
+    border-radius: var(--border-radius-base);
     width: 100%;
 }
 
@@ -340,7 +342,7 @@ button.close-banner {
     display: flex;
     flex-direction: column;
     width: 100%;
-    font-size: var(--font-size-h2);
+    font-size: var(--font-size-h3);
     font-weight: var(--font-weight-semibold);
     line-height: var(--line-height-large-xl);
     color: var(--color-white);
@@ -349,7 +351,7 @@ button.close-banner {
 .label {
     display: block;
     padding: 8px;
-    border-radius: 8px;
+    border-radius: var(--border-radius-small);
     width: fit-content;
     font-weight: var(--font-weight-semibold);
     font-size: var(--font-size-labels);
@@ -360,21 +362,16 @@ button.close-banner {
     color: var(--color-white);
 }
 
-.restaurants .label.grey.second {
-    position: absolute;
-    left: 183px;
-}
-
-.label.grey.second {
-    position: absolute;
-    left: 94px;
+.left-labels {
+    display: flex;
+    align-items: center;
+    gap: 8px;
 }
 
 .labels {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    position: relative;
 }
 
 .label.soon {
@@ -394,11 +391,11 @@ button.close-banner {
     margin-top: 32px;
     width: 100%;
     padding: 16px 24px;
-    border-radius: 16px;
+    border-radius: var(--border-radius-base);
     color: var(--color-dark);
     border: solid 2px var(--color-dark);
     background-color: transparent;
-    font-family: var(--font-family-base);
+    font-family: var(--font-family-base), sans-serif;
     font-size: var(--font-size-text-medium);
     line-height: var(--line-height-medium);
     font-weight: var(--font-weight-semibold);
