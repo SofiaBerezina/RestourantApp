@@ -552,3 +552,7 @@ hr {
 .licence a {
     text-decoration: underline;
 }
+
+.logo__footer {
+    margin-right: 147px;
+}
